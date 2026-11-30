@@ -17,6 +17,7 @@
 | [0074-search-a-2d-matrix](https://github.com/sanika2506/Leetcode-Dsa/tree/master/0074-search-a-2d-matrix) |
 | [0075-sort-colors](https://github.com/sanika2506/Leetcode-Dsa/tree/master/0075-sort-colors) |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/sanika2506/Leetcode-Dsa/tree/master/0081-search-in-rotated-sorted-array-ii) |
+| [0088-merge-sorted-array](https://github.com/sanika2506/Leetcode-Dsa/tree/master/0088-merge-sorted-array) |
 | [0118-pascals-triangle](https://github.com/sanika2506/Leetcode-Dsa/tree/master/0118-pascals-triangle) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/sanika2506/Leetcode-Dsa/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0136-single-number](https://github.com/sanika2506/Leetcode-Dsa/tree/master/0136-single-number) |
@@ -215,6 +216,7 @@
 | [0042-trapping-rain-water](https://github.com/sanika2506/Leetcode-Dsa/tree/master/0042-trapping-rain-water) |
 | [0061-rotate-list](https://github.com/sanika2506/Leetcode-Dsa/tree/master/0061-rotate-list) |
 | [0075-sort-colors](https://github.com/sanika2506/Leetcode-Dsa/tree/master/0075-sort-colors) |
+| [0088-merge-sorted-array](https://github.com/sanika2506/Leetcode-Dsa/tree/master/0088-merge-sorted-array) |
 | [0125-valid-palindrome](https://github.com/sanika2506/Leetcode-Dsa/tree/master/0125-valid-palindrome) |
 | [0141-linked-list-cycle](https://github.com/sanika2506/Leetcode-Dsa/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/sanika2506/Leetcode-Dsa/tree/master/0142-linked-list-cycle-ii) |
@@ -237,6 +239,7 @@
 |  |
 | ------- |
 | [0075-sort-colors](https://github.com/sanika2506/Leetcode-Dsa/tree/master/0075-sort-colors) |
+| [0088-merge-sorted-array](https://github.com/sanika2506/Leetcode-Dsa/tree/master/0088-merge-sorted-array) |
 | [0148-sort-list](https://github.com/sanika2506/Leetcode-Dsa/tree/master/0148-sort-list) |
 | [0169-majority-element](https://github.com/sanika2506/Leetcode-Dsa/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/sanika2506/Leetcode-Dsa/tree/master/0217-contains-duplicate) |
