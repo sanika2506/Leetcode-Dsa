@@ -55,6 +55,7 @@
 | [0977-squares-of-a-sorted-array](https://github.com/sanika2506/Leetcode-Dsa/tree/master/0977-squares-of-a-sorted-array) |
 | [1004-max-consecutive-ones-iii](https://github.com/sanika2506/Leetcode-Dsa/tree/master/1004-max-consecutive-ones-iii) |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/sanika2506/Leetcode-Dsa/tree/master/1011-capacity-to-ship-packages-within-d-days) |
+| [1037-valid-boomerang](https://github.com/sanika2506/Leetcode-Dsa/tree/master/1037-valid-boomerang) |
 | [1260-shift-2d-grid](https://github.com/sanika2506/Leetcode-Dsa/tree/master/1260-shift-2d-grid) |
 | [1283-find-the-smallest-divisor-given-a-threshold](https://github.com/sanika2506/Leetcode-Dsa/tree/master/1283-find-the-smallest-divisor-given-a-threshold) |
 | [1431-kids-with-the-greatest-number-of-candies](https://github.com/sanika2506/Leetcode-Dsa/tree/master/1431-kids-with-the-greatest-number-of-candies) |
@@ -187,6 +188,7 @@
 | [0441-arranging-coins](https://github.com/sanika2506/Leetcode-Dsa/tree/master/0441-arranging-coins) |
 | [0486-predict-the-winner](https://github.com/sanika2506/Leetcode-Dsa/tree/master/0486-predict-the-winner) |
 | [0509-fibonacci-number](https://github.com/sanika2506/Leetcode-Dsa/tree/master/0509-fibonacci-number) |
+| [1037-valid-boomerang](https://github.com/sanika2506/Leetcode-Dsa/tree/master/1037-valid-boomerang) |
 | [1399-count-largest-group](https://github.com/sanika2506/Leetcode-Dsa/tree/master/1399-count-largest-group) |
 | [1486-xor-operation-in-an-array](https://github.com/sanika2506/Leetcode-Dsa/tree/master/1486-xor-operation-in-an-array) |
 | [2235-add-two-integers](https://github.com/sanika2506/Leetcode-Dsa/tree/master/2235-add-two-integers) |
@@ -557,4 +559,8 @@
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/sanika2506/Leetcode-Dsa/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0530-minimum-absolute-difference-in-bst](https://github.com/sanika2506/Leetcode-Dsa/tree/master/0530-minimum-absolute-difference-in-bst) |
 | [0700-search-in-a-binary-search-tree](https://github.com/sanika2506/Leetcode-Dsa/tree/master/0700-search-in-a-binary-search-tree) |
+## Geometry
+|  |
+| ------- |
+| [1037-valid-boomerang](https://github.com/sanika2506/Leetcode-Dsa/tree/master/1037-valid-boomerang) |
 <!---LeetCode Topics End-->
