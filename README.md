@@ -67,6 +67,7 @@
 | [1619-mean-of-array-after-removing-some-elements](https://github.com/sanika2506/Leetcode-Dsa/tree/master/1619-mean-of-array-after-removing-some-elements) |
 | [1901-find-a-peak-element-ii](https://github.com/sanika2506/Leetcode-Dsa/tree/master/1901-find-a-peak-element-ii) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/sanika2506/Leetcode-Dsa/tree/master/2089-find-target-indices-after-sorting-array) |
+| [2256-minimum-average-difference](https://github.com/sanika2506/Leetcode-Dsa/tree/master/2256-minimum-average-difference) |
 | [2540-minimum-common-value](https://github.com/sanika2506/Leetcode-Dsa/tree/master/2540-minimum-common-value) |
 | [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/sanika2506/Leetcode-Dsa/tree/master/2824-count-pairs-whose-sum-is-less-than-target) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/sanika2506/Leetcode-Dsa/tree/master/3727-maximum-alternating-sum-of-squares) |
@@ -285,6 +286,7 @@
 | [0713-subarray-product-less-than-k](https://github.com/sanika2506/Leetcode-Dsa/tree/master/0713-subarray-product-less-than-k) |
 | [1004-max-consecutive-ones-iii](https://github.com/sanika2506/Leetcode-Dsa/tree/master/1004-max-consecutive-ones-iii) |
 | [1480-running-sum-of-1d-array](https://github.com/sanika2506/Leetcode-Dsa/tree/master/1480-running-sum-of-1d-array) |
+| [2256-minimum-average-difference](https://github.com/sanika2506/Leetcode-Dsa/tree/master/2256-minimum-average-difference) |
 ## Counting
 |  |
 | ------- |
