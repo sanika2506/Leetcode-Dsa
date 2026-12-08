@@ -14,7 +14,6 @@ public:
         while(head != NULL && head->val == val){
             ListNode* temp = head;
             head = head->next;
-            delete temp;
         }
         if(head == NULL){
             return NULL;
@@ -24,7 +23,6 @@ public:
             if(temp->next->val == val){
                 ListNode* t2 = temp->next;
                 temp->next = temp->next->next;
-                delete t2;
             }else{
                 temp = temp->next;
             }
