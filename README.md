@@ -68,6 +68,7 @@
 | [1901-find-a-peak-element-ii](https://github.com/sanika2506/Leetcode-Dsa/tree/master/1901-find-a-peak-element-ii) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/sanika2506/Leetcode-Dsa/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2256-minimum-average-difference](https://github.com/sanika2506/Leetcode-Dsa/tree/master/2256-minimum-average-difference) |
+| [2295-replace-elements-in-an-array](https://github.com/sanika2506/Leetcode-Dsa/tree/master/2295-replace-elements-in-an-array) |
 | [2540-minimum-common-value](https://github.com/sanika2506/Leetcode-Dsa/tree/master/2540-minimum-common-value) |
 | [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/sanika2506/Leetcode-Dsa/tree/master/2824-count-pairs-whose-sum-is-less-than-target) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/sanika2506/Leetcode-Dsa/tree/master/3727-maximum-alternating-sum-of-squares) |
@@ -97,6 +98,7 @@
 | [0888-fair-candy-swap](https://github.com/sanika2506/Leetcode-Dsa/tree/master/0888-fair-candy-swap) |
 | [0904-fruit-into-baskets](https://github.com/sanika2506/Leetcode-Dsa/tree/master/0904-fruit-into-baskets) |
 | [1399-count-largest-group](https://github.com/sanika2506/Leetcode-Dsa/tree/master/1399-count-largest-group) |
+| [2295-replace-elements-in-an-array](https://github.com/sanika2506/Leetcode-Dsa/tree/master/2295-replace-elements-in-an-array) |
 | [2540-minimum-common-value](https://github.com/sanika2506/Leetcode-Dsa/tree/master/2540-minimum-common-value) |
 | [3016-minimum-number-of-pushes-to-type-word-ii](https://github.com/sanika2506/Leetcode-Dsa/tree/master/3016-minimum-number-of-pushes-to-type-word-ii) |
 | [3518-smallest-palindromic-rearrangement-ii](https://github.com/sanika2506/Leetcode-Dsa/tree/master/3518-smallest-palindromic-rearrangement-ii) |
@@ -119,6 +121,7 @@
 | [0566-reshape-the-matrix](https://github.com/sanika2506/Leetcode-Dsa/tree/master/0566-reshape-the-matrix) |
 | [0867-transpose-matrix](https://github.com/sanika2506/Leetcode-Dsa/tree/master/0867-transpose-matrix) |
 | [1260-shift-2d-grid](https://github.com/sanika2506/Leetcode-Dsa/tree/master/1260-shift-2d-grid) |
+| [2295-replace-elements-in-an-array](https://github.com/sanika2506/Leetcode-Dsa/tree/master/2295-replace-elements-in-an-array) |
 | [2390-removing-stars-from-a-string](https://github.com/sanika2506/Leetcode-Dsa/tree/master/2390-removing-stars-from-a-string) |
 | [3360-stone-removal-game](https://github.com/sanika2506/Leetcode-Dsa/tree/master/3360-stone-removal-game) |
 | [3498-reverse-degree-of-a-string](https://github.com/sanika2506/Leetcode-Dsa/tree/master/3498-reverse-degree-of-a-string) |
