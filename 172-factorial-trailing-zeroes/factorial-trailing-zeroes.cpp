@@ -6,7 +6,7 @@ public:
             int j = i;
             while(j%5==0){
                 count ++;
-                j = j/5;
+                j /=5;
             }
         }
         return count;
