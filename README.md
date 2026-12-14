@@ -585,4 +585,8 @@
 |  |
 | ------- |
 | [1037-valid-boomerang](https://github.com/sanika2506/Leetcode-Dsa/tree/master/1037-valid-boomerang) |
+## Database
+|  |
+| ------- |
+| [0595-big-countries](https://github.com/sanika2506/Leetcode-Dsa/tree/master/0595-big-countries) |
 <!---LeetCode Topics End-->
