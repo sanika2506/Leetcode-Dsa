@@ -540,6 +540,7 @@
 | [0226-invert-binary-tree](https://github.com/sanika2506/Leetcode-Dsa/tree/master/0226-invert-binary-tree) |
 | [0404-sum-of-left-leaves](https://github.com/sanika2506/Leetcode-Dsa/tree/master/0404-sum-of-left-leaves) |
 | [0530-minimum-absolute-difference-in-bst](https://github.com/sanika2506/Leetcode-Dsa/tree/master/0530-minimum-absolute-difference-in-bst) |
+| [0543-diameter-of-binary-tree](https://github.com/sanika2506/Leetcode-Dsa/tree/master/0543-diameter-of-binary-tree) |
 | [0700-search-in-a-binary-search-tree](https://github.com/sanika2506/Leetcode-Dsa/tree/master/0700-search-in-a-binary-search-tree) |
 | [0701-insert-into-a-binary-search-tree](https://github.com/sanika2506/Leetcode-Dsa/tree/master/0701-insert-into-a-binary-search-tree) |
 ## Depth-First Search
@@ -553,6 +554,7 @@
 | [0226-invert-binary-tree](https://github.com/sanika2506/Leetcode-Dsa/tree/master/0226-invert-binary-tree) |
 | [0404-sum-of-left-leaves](https://github.com/sanika2506/Leetcode-Dsa/tree/master/0404-sum-of-left-leaves) |
 | [0530-minimum-absolute-difference-in-bst](https://github.com/sanika2506/Leetcode-Dsa/tree/master/0530-minimum-absolute-difference-in-bst) |
+| [0543-diameter-of-binary-tree](https://github.com/sanika2506/Leetcode-Dsa/tree/master/0543-diameter-of-binary-tree) |
 ## Binary Tree
 |  |
 | ------- |
@@ -566,6 +568,7 @@
 | [0226-invert-binary-tree](https://github.com/sanika2506/Leetcode-Dsa/tree/master/0226-invert-binary-tree) |
 | [0404-sum-of-left-leaves](https://github.com/sanika2506/Leetcode-Dsa/tree/master/0404-sum-of-left-leaves) |
 | [0530-minimum-absolute-difference-in-bst](https://github.com/sanika2506/Leetcode-Dsa/tree/master/0530-minimum-absolute-difference-in-bst) |
+| [0543-diameter-of-binary-tree](https://github.com/sanika2506/Leetcode-Dsa/tree/master/0543-diameter-of-binary-tree) |
 | [0700-search-in-a-binary-search-tree](https://github.com/sanika2506/Leetcode-Dsa/tree/master/0700-search-in-a-binary-search-tree) |
 | [0701-insert-into-a-binary-search-tree](https://github.com/sanika2506/Leetcode-Dsa/tree/master/0701-insert-into-a-binary-search-tree) |
 ## Breadth-First Search
@@ -595,4 +598,8 @@
 | [0584-find-customer-referee](https://github.com/sanika2506/Leetcode-Dsa/tree/master/0584-find-customer-referee) |
 | [0595-big-countries](https://github.com/sanika2506/Leetcode-Dsa/tree/master/0595-big-countries) |
 | [1757-recyclable-and-low-fat-products](https://github.com/sanika2506/Leetcode-Dsa/tree/master/1757-recyclable-and-low-fat-products) |
+## DP on Trees
+|  |
+| ------- |
+| [0543-diameter-of-binary-tree](https://github.com/sanika2506/Leetcode-Dsa/tree/master/0543-diameter-of-binary-tree) |
 <!---LeetCode Topics End-->
