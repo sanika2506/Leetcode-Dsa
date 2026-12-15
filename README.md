@@ -541,6 +541,7 @@
 | [0404-sum-of-left-leaves](https://github.com/sanika2506/Leetcode-Dsa/tree/master/0404-sum-of-left-leaves) |
 | [0530-minimum-absolute-difference-in-bst](https://github.com/sanika2506/Leetcode-Dsa/tree/master/0530-minimum-absolute-difference-in-bst) |
 | [0700-search-in-a-binary-search-tree](https://github.com/sanika2506/Leetcode-Dsa/tree/master/0700-search-in-a-binary-search-tree) |
+| [0701-insert-into-a-binary-search-tree](https://github.com/sanika2506/Leetcode-Dsa/tree/master/0701-insert-into-a-binary-search-tree) |
 ## Depth-First Search
 |  |
 | ------- |
@@ -566,6 +567,7 @@
 | [0404-sum-of-left-leaves](https://github.com/sanika2506/Leetcode-Dsa/tree/master/0404-sum-of-left-leaves) |
 | [0530-minimum-absolute-difference-in-bst](https://github.com/sanika2506/Leetcode-Dsa/tree/master/0530-minimum-absolute-difference-in-bst) |
 | [0700-search-in-a-binary-search-tree](https://github.com/sanika2506/Leetcode-Dsa/tree/master/0700-search-in-a-binary-search-tree) |
+| [0701-insert-into-a-binary-search-tree](https://github.com/sanika2506/Leetcode-Dsa/tree/master/0701-insert-into-a-binary-search-tree) |
 ## Breadth-First Search
 |  |
 | ------- |
@@ -582,6 +584,7 @@
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/sanika2506/Leetcode-Dsa/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0530-minimum-absolute-difference-in-bst](https://github.com/sanika2506/Leetcode-Dsa/tree/master/0530-minimum-absolute-difference-in-bst) |
 | [0700-search-in-a-binary-search-tree](https://github.com/sanika2506/Leetcode-Dsa/tree/master/0700-search-in-a-binary-search-tree) |
+| [0701-insert-into-a-binary-search-tree](https://github.com/sanika2506/Leetcode-Dsa/tree/master/0701-insert-into-a-binary-search-tree) |
 ## Geometry
 |  |
 | ------- |
