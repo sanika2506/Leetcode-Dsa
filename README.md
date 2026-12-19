@@ -175,6 +175,7 @@
 | [0070-climbing-stairs](https://github.com/sanika2506/Leetcode-Dsa/tree/master/0070-climbing-stairs) |
 | [0118-pascals-triangle](https://github.com/sanika2506/Leetcode-Dsa/tree/master/0118-pascals-triangle) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/sanika2506/Leetcode-Dsa/tree/master/0121-best-time-to-buy-and-sell-stock) |
+| [0124-binary-tree-maximum-path-sum](https://github.com/sanika2506/Leetcode-Dsa/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0410-split-array-largest-sum](https://github.com/sanika2506/Leetcode-Dsa/tree/master/0410-split-array-largest-sum) |
 | [0486-predict-the-winner](https://github.com/sanika2506/Leetcode-Dsa/tree/master/0486-predict-the-winner) |
 | [0509-fibonacci-number](https://github.com/sanika2506/Leetcode-Dsa/tree/master/0509-fibonacci-number) |
@@ -545,6 +546,7 @@
 | [0104-maximum-depth-of-binary-tree](https://github.com/sanika2506/Leetcode-Dsa/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/sanika2506/Leetcode-Dsa/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0110-balanced-binary-tree](https://github.com/sanika2506/Leetcode-Dsa/tree/master/0110-balanced-binary-tree) |
+| [0124-binary-tree-maximum-path-sum](https://github.com/sanika2506/Leetcode-Dsa/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0226-invert-binary-tree](https://github.com/sanika2506/Leetcode-Dsa/tree/master/0226-invert-binary-tree) |
 | [0404-sum-of-left-leaves](https://github.com/sanika2506/Leetcode-Dsa/tree/master/0404-sum-of-left-leaves) |
 | [0530-minimum-absolute-difference-in-bst](https://github.com/sanika2506/Leetcode-Dsa/tree/master/0530-minimum-absolute-difference-in-bst) |
@@ -560,6 +562,7 @@
 | [0101-symmetric-tree](https://github.com/sanika2506/Leetcode-Dsa/tree/master/0101-symmetric-tree) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/sanika2506/Leetcode-Dsa/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0110-balanced-binary-tree](https://github.com/sanika2506/Leetcode-Dsa/tree/master/0110-balanced-binary-tree) |
+| [0124-binary-tree-maximum-path-sum](https://github.com/sanika2506/Leetcode-Dsa/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0226-invert-binary-tree](https://github.com/sanika2506/Leetcode-Dsa/tree/master/0226-invert-binary-tree) |
 | [0404-sum-of-left-leaves](https://github.com/sanika2506/Leetcode-Dsa/tree/master/0404-sum-of-left-leaves) |
 | [0530-minimum-absolute-difference-in-bst](https://github.com/sanika2506/Leetcode-Dsa/tree/master/0530-minimum-absolute-difference-in-bst) |
@@ -575,6 +578,7 @@
 | [0104-maximum-depth-of-binary-tree](https://github.com/sanika2506/Leetcode-Dsa/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/sanika2506/Leetcode-Dsa/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0110-balanced-binary-tree](https://github.com/sanika2506/Leetcode-Dsa/tree/master/0110-balanced-binary-tree) |
+| [0124-binary-tree-maximum-path-sum](https://github.com/sanika2506/Leetcode-Dsa/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0226-invert-binary-tree](https://github.com/sanika2506/Leetcode-Dsa/tree/master/0226-invert-binary-tree) |
 | [0404-sum-of-left-leaves](https://github.com/sanika2506/Leetcode-Dsa/tree/master/0404-sum-of-left-leaves) |
 | [0530-minimum-absolute-difference-in-bst](https://github.com/sanika2506/Leetcode-Dsa/tree/master/0530-minimum-absolute-difference-in-bst) |
@@ -615,5 +619,6 @@
 ## DP on Trees
 |  |
 | ------- |
+| [0124-binary-tree-maximum-path-sum](https://github.com/sanika2506/Leetcode-Dsa/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0543-diameter-of-binary-tree](https://github.com/sanika2506/Leetcode-Dsa/tree/master/0543-diameter-of-binary-tree) |
 <!---LeetCode Topics End-->
