@@ -18,6 +18,7 @@
 | [0075-sort-colors](https://github.com/sanika2506/Leetcode-Dsa/tree/master/0075-sort-colors) |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/sanika2506/Leetcode-Dsa/tree/master/0081-search-in-rotated-sorted-array-ii) |
 | [0084-largest-rectangle-in-histogram](https://github.com/sanika2506/Leetcode-Dsa/tree/master/0084-largest-rectangle-in-histogram) |
+| [0085-maximal-rectangle](https://github.com/sanika2506/Leetcode-Dsa/tree/master/0085-maximal-rectangle) |
 | [0088-merge-sorted-array](https://github.com/sanika2506/Leetcode-Dsa/tree/master/0088-merge-sorted-array) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/sanika2506/Leetcode-Dsa/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0118-pascals-triangle](https://github.com/sanika2506/Leetcode-Dsa/tree/master/0118-pascals-triangle) |
@@ -117,6 +118,7 @@
 |  |
 | ------- |
 | [0074-search-a-2d-matrix](https://github.com/sanika2506/Leetcode-Dsa/tree/master/0074-search-a-2d-matrix) |
+| [0085-maximal-rectangle](https://github.com/sanika2506/Leetcode-Dsa/tree/master/0085-maximal-rectangle) |
 | [0240-search-a-2d-matrix-ii](https://github.com/sanika2506/Leetcode-Dsa/tree/master/0240-search-a-2d-matrix-ii) |
 | [0566-reshape-the-matrix](https://github.com/sanika2506/Leetcode-Dsa/tree/master/0566-reshape-the-matrix) |
 | [0766-toeplitz-matrix](https://github.com/sanika2506/Leetcode-Dsa/tree/master/0766-toeplitz-matrix) |
@@ -178,6 +180,7 @@
 | ------- |
 | [0042-trapping-rain-water](https://github.com/sanika2506/Leetcode-Dsa/tree/master/0042-trapping-rain-water) |
 | [0070-climbing-stairs](https://github.com/sanika2506/Leetcode-Dsa/tree/master/0070-climbing-stairs) |
+| [0085-maximal-rectangle](https://github.com/sanika2506/Leetcode-Dsa/tree/master/0085-maximal-rectangle) |
 | [0118-pascals-triangle](https://github.com/sanika2506/Leetcode-Dsa/tree/master/0118-pascals-triangle) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/sanika2506/Leetcode-Dsa/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/sanika2506/Leetcode-Dsa/tree/master/0124-binary-tree-maximum-path-sum) |
@@ -414,6 +417,7 @@
 | [0020-valid-parentheses](https://github.com/sanika2506/Leetcode-Dsa/tree/master/0020-valid-parentheses) |
 | [0042-trapping-rain-water](https://github.com/sanika2506/Leetcode-Dsa/tree/master/0042-trapping-rain-water) |
 | [0084-largest-rectangle-in-histogram](https://github.com/sanika2506/Leetcode-Dsa/tree/master/0084-largest-rectangle-in-histogram) |
+| [0085-maximal-rectangle](https://github.com/sanika2506/Leetcode-Dsa/tree/master/0085-maximal-rectangle) |
 | [0094-binary-tree-inorder-traversal](https://github.com/sanika2506/Leetcode-Dsa/tree/master/0094-binary-tree-inorder-traversal) |
 | [0225-implement-stack-using-queues](https://github.com/sanika2506/Leetcode-Dsa/tree/master/0225-implement-stack-using-queues) |
 | [0234-palindrome-linked-list](https://github.com/sanika2506/Leetcode-Dsa/tree/master/0234-palindrome-linked-list) |
@@ -457,6 +461,7 @@
 | ------- |
 | [0042-trapping-rain-water](https://github.com/sanika2506/Leetcode-Dsa/tree/master/0042-trapping-rain-water) |
 | [0084-largest-rectangle-in-histogram](https://github.com/sanika2506/Leetcode-Dsa/tree/master/0084-largest-rectangle-in-histogram) |
+| [0085-maximal-rectangle](https://github.com/sanika2506/Leetcode-Dsa/tree/master/0085-maximal-rectangle) |
 | [0402-remove-k-digits](https://github.com/sanika2506/Leetcode-Dsa/tree/master/0402-remove-k-digits) |
 | [0496-next-greater-element-i](https://github.com/sanika2506/Leetcode-Dsa/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/sanika2506/Leetcode-Dsa/tree/master/0503-next-greater-element-ii) |
