@@ -81,6 +81,7 @@
 | [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/sanika2506/Leetcode-Dsa/tree/master/2824-count-pairs-whose-sum-is-less-than-target) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/sanika2506/Leetcode-Dsa/tree/master/3727-maximum-alternating-sum-of-squares) |
 | [3731-find-missing-elements](https://github.com/sanika2506/Leetcode-Dsa/tree/master/3731-find-missing-elements) |
+| [3842-toggle-light-bulbs](https://github.com/sanika2506/Leetcode-Dsa/tree/master/3842-toggle-light-bulbs) |
 | [3912-valid-elements-in-an-array](https://github.com/sanika2506/Leetcode-Dsa/tree/master/3912-valid-elements-in-an-array) |
 ## Hash Table
 |  |
@@ -114,6 +115,7 @@
 | [3016-minimum-number-of-pushes-to-type-word-ii](https://github.com/sanika2506/Leetcode-Dsa/tree/master/3016-minimum-number-of-pushes-to-type-word-ii) |
 | [3518-smallest-palindromic-rearrangement-ii](https://github.com/sanika2506/Leetcode-Dsa/tree/master/3518-smallest-palindromic-rearrangement-ii) |
 | [3731-find-missing-elements](https://github.com/sanika2506/Leetcode-Dsa/tree/master/3731-find-missing-elements) |
+| [3842-toggle-light-bulbs](https://github.com/sanika2506/Leetcode-Dsa/tree/master/3842-toggle-light-bulbs) |
 ## Matrix
 |  |
 | ------- |
@@ -141,6 +143,7 @@
 | [2390-removing-stars-from-a-string](https://github.com/sanika2506/Leetcode-Dsa/tree/master/2390-removing-stars-from-a-string) |
 | [3360-stone-removal-game](https://github.com/sanika2506/Leetcode-Dsa/tree/master/3360-stone-removal-game) |
 | [3498-reverse-degree-of-a-string](https://github.com/sanika2506/Leetcode-Dsa/tree/master/3498-reverse-degree-of-a-string) |
+| [3842-toggle-light-bulbs](https://github.com/sanika2506/Leetcode-Dsa/tree/master/3842-toggle-light-bulbs) |
 ## Binary Search
 |  |
 | ------- |
@@ -295,6 +298,7 @@
 | [3517-smallest-palindromic-rearrangement-i](https://github.com/sanika2506/Leetcode-Dsa/tree/master/3517-smallest-palindromic-rearrangement-i) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/sanika2506/Leetcode-Dsa/tree/master/3727-maximum-alternating-sum-of-squares) |
 | [3731-find-missing-elements](https://github.com/sanika2506/Leetcode-Dsa/tree/master/3731-find-missing-elements) |
+| [3842-toggle-light-bulbs](https://github.com/sanika2506/Leetcode-Dsa/tree/master/3842-toggle-light-bulbs) |
 ## Greedy
 |  |
 | ------- |
