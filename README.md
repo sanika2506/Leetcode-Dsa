@@ -358,6 +358,7 @@
 | [0387-first-unique-character-in-a-string](https://github.com/sanika2506/Leetcode-Dsa/tree/master/0387-first-unique-character-in-a-string) |
 | [0389-find-the-difference](https://github.com/sanika2506/Leetcode-Dsa/tree/master/0389-find-the-difference) |
 | [0402-remove-k-digits](https://github.com/sanika2506/Leetcode-Dsa/tree/master/0402-remove-k-digits) |
+| [0459-repeated-substring-pattern](https://github.com/sanika2506/Leetcode-Dsa/tree/master/0459-repeated-substring-pattern) |
 | [1021-remove-outermost-parentheses](https://github.com/sanika2506/Leetcode-Dsa/tree/master/1021-remove-outermost-parentheses) |
 | [1190-reverse-substrings-between-each-pair-of-parentheses](https://github.com/sanika2506/Leetcode-Dsa/tree/master/1190-reverse-substrings-between-each-pair-of-parentheses) |
 | [1832-check-if-the-sentence-is-pangram](https://github.com/sanika2506/Leetcode-Dsa/tree/master/1832-check-if-the-sentence-is-pangram) |
@@ -498,14 +499,17 @@
 |  |
 | ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/sanika2506/Leetcode-Dsa/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+| [0459-repeated-substring-pattern](https://github.com/sanika2506/Leetcode-Dsa/tree/master/0459-repeated-substring-pattern) |
 ## Z Algorithm
 |  |
 | ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/sanika2506/Leetcode-Dsa/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+| [0459-repeated-substring-pattern](https://github.com/sanika2506/Leetcode-Dsa/tree/master/0459-repeated-substring-pattern) |
 ## Knuth–Morris–Pratt Algorithm
 |  |
 | ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/sanika2506/Leetcode-Dsa/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+| [0459-repeated-substring-pattern](https://github.com/sanika2506/Leetcode-Dsa/tree/master/0459-repeated-substring-pattern) |
 ## Boyer–Moore String-Search Algorithm
 |  |
 | ------- |
