@@ -144,6 +144,7 @@
 | [3360-stone-removal-game](https://github.com/sanika2506/Leetcode-Dsa/tree/master/3360-stone-removal-game) |
 | [3498-reverse-degree-of-a-string](https://github.com/sanika2506/Leetcode-Dsa/tree/master/3498-reverse-degree-of-a-string) |
 | [3842-toggle-light-bulbs](https://github.com/sanika2506/Leetcode-Dsa/tree/master/3842-toggle-light-bulbs) |
+| [3894-traffic-signal-color](https://github.com/sanika2506/Leetcode-Dsa/tree/master/3894-traffic-signal-color) |
 ## Binary Search
 |  |
 | ------- |
@@ -223,6 +224,7 @@
 | [3518-smallest-palindromic-rearrangement-ii](https://github.com/sanika2506/Leetcode-Dsa/tree/master/3518-smallest-palindromic-rearrangement-ii) |
 | [3658-gcd-of-odd-and-even-sums](https://github.com/sanika2506/Leetcode-Dsa/tree/master/3658-gcd-of-odd-and-even-sums) |
 | [3754-concatenate-non-zero-digits-and-multiply-by-sum-i](https://github.com/sanika2506/Leetcode-Dsa/tree/master/3754-concatenate-non-zero-digits-and-multiply-by-sum-i) |
+| [3894-traffic-signal-color](https://github.com/sanika2506/Leetcode-Dsa/tree/master/3894-traffic-signal-color) |
 ## Number Theory
 |  |
 | ------- |
@@ -367,6 +369,7 @@
 | [3498-reverse-degree-of-a-string](https://github.com/sanika2506/Leetcode-Dsa/tree/master/3498-reverse-degree-of-a-string) |
 | [3517-smallest-palindromic-rearrangement-i](https://github.com/sanika2506/Leetcode-Dsa/tree/master/3517-smallest-palindromic-rearrangement-i) |
 | [3518-smallest-palindromic-rearrangement-ii](https://github.com/sanika2506/Leetcode-Dsa/tree/master/3518-smallest-palindromic-rearrangement-ii) |
+| [3894-traffic-signal-color](https://github.com/sanika2506/Leetcode-Dsa/tree/master/3894-traffic-signal-color) |
 ## Linked List
 |  |
 | ------- |
