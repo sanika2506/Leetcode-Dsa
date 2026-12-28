@@ -14,6 +14,7 @@
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/sanika2506/Leetcode-Dsa/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0035-search-insert-position](https://github.com/sanika2506/Leetcode-Dsa/tree/master/0035-search-insert-position) |
 | [0042-trapping-rain-water](https://github.com/sanika2506/Leetcode-Dsa/tree/master/0042-trapping-rain-water) |
+| [0049-group-anagrams](https://github.com/sanika2506/Leetcode-Dsa/tree/master/0049-group-anagrams) |
 | [0074-search-a-2d-matrix](https://github.com/sanika2506/Leetcode-Dsa/tree/master/0074-search-a-2d-matrix) |
 | [0075-sort-colors](https://github.com/sanika2506/Leetcode-Dsa/tree/master/0075-sort-colors) |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/sanika2506/Leetcode-Dsa/tree/master/0081-search-in-rotated-sorted-array-ii) |
@@ -90,6 +91,7 @@
 | [0003-longest-substring-without-repeating-characters](https://github.com/sanika2506/Leetcode-Dsa/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0012-integer-to-roman](https://github.com/sanika2506/Leetcode-Dsa/tree/master/0012-integer-to-roman) |
 | [0013-roman-to-integer](https://github.com/sanika2506/Leetcode-Dsa/tree/master/0013-roman-to-integer) |
+| [0049-group-anagrams](https://github.com/sanika2506/Leetcode-Dsa/tree/master/0049-group-anagrams) |
 | [0141-linked-list-cycle](https://github.com/sanika2506/Leetcode-Dsa/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/sanika2506/Leetcode-Dsa/tree/master/0142-linked-list-cycle-ii) |
 | [0160-intersection-of-two-linked-lists](https://github.com/sanika2506/Leetcode-Dsa/tree/master/0160-intersection-of-two-linked-lists) |
@@ -277,6 +279,7 @@
 ## Sorting
 |  |
 | ------- |
+| [0049-group-anagrams](https://github.com/sanika2506/Leetcode-Dsa/tree/master/0049-group-anagrams) |
 | [0075-sort-colors](https://github.com/sanika2506/Leetcode-Dsa/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/sanika2506/Leetcode-Dsa/tree/master/0088-merge-sorted-array) |
 | [0148-sort-list](https://github.com/sanika2506/Leetcode-Dsa/tree/master/0148-sort-list) |
@@ -346,6 +349,7 @@
 | [0020-valid-parentheses](https://github.com/sanika2506/Leetcode-Dsa/tree/master/0020-valid-parentheses) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/sanika2506/Leetcode-Dsa/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0043-multiply-strings](https://github.com/sanika2506/Leetcode-Dsa/tree/master/0043-multiply-strings) |
+| [0049-group-anagrams](https://github.com/sanika2506/Leetcode-Dsa/tree/master/0049-group-anagrams) |
 | [0058-length-of-last-word](https://github.com/sanika2506/Leetcode-Dsa/tree/master/0058-length-of-last-word) |
 | [0067-add-binary](https://github.com/sanika2506/Leetcode-Dsa/tree/master/0067-add-binary) |
 | [0125-valid-palindrome](https://github.com/sanika2506/Leetcode-Dsa/tree/master/0125-valid-palindrome) |
