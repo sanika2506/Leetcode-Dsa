@@ -15,6 +15,7 @@
 | [0035-search-insert-position](https://github.com/sanika2506/Leetcode-Dsa/tree/master/0035-search-insert-position) |
 | [0042-trapping-rain-water](https://github.com/sanika2506/Leetcode-Dsa/tree/master/0042-trapping-rain-water) |
 | [0049-group-anagrams](https://github.com/sanika2506/Leetcode-Dsa/tree/master/0049-group-anagrams) |
+| [0055-jump-game](https://github.com/sanika2506/Leetcode-Dsa/tree/master/0055-jump-game) |
 | [0074-search-a-2d-matrix](https://github.com/sanika2506/Leetcode-Dsa/tree/master/0074-search-a-2d-matrix) |
 | [0075-sort-colors](https://github.com/sanika2506/Leetcode-Dsa/tree/master/0075-sort-colors) |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/sanika2506/Leetcode-Dsa/tree/master/0081-search-in-rotated-sorted-array-ii) |
@@ -189,6 +190,7 @@
 |  |
 | ------- |
 | [0042-trapping-rain-water](https://github.com/sanika2506/Leetcode-Dsa/tree/master/0042-trapping-rain-water) |
+| [0055-jump-game](https://github.com/sanika2506/Leetcode-Dsa/tree/master/0055-jump-game) |
 | [0070-climbing-stairs](https://github.com/sanika2506/Leetcode-Dsa/tree/master/0070-climbing-stairs) |
 | [0085-maximal-rectangle](https://github.com/sanika2506/Leetcode-Dsa/tree/master/0085-maximal-rectangle) |
 | [0118-pascals-triangle](https://github.com/sanika2506/Leetcode-Dsa/tree/master/0118-pascals-triangle) |
@@ -312,6 +314,7 @@
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/sanika2506/Leetcode-Dsa/tree/master/0011-container-with-most-water) |
+| [0055-jump-game](https://github.com/sanika2506/Leetcode-Dsa/tree/master/0055-jump-game) |
 | [0402-remove-k-digits](https://github.com/sanika2506/Leetcode-Dsa/tree/master/0402-remove-k-digits) |
 | [0410-split-array-largest-sum](https://github.com/sanika2506/Leetcode-Dsa/tree/master/0410-split-array-largest-sum) |
 | [0455-assign-cookies](https://github.com/sanika2506/Leetcode-Dsa/tree/master/0455-assign-cookies) |
